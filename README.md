@@ -27,7 +27,11 @@ The service is built on a modern Python stack, operating as a lightweight Flask 
 
 ## Architecture
 
-![Architecture](asset/adze_architecture.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="asset/adze_architecture_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="asset/adze_architecture_light.svg">
+  <img alt="adze" src="asset/adze_architecture_light.svg">
+</picture>
 
 ---
 
