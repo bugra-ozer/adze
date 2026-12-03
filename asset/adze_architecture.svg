@@ -5,7 +5,8 @@
     </marker>
   </defs>
 
-  <!-- transparent background (no background rect) -->
+  <!-- background -->
+  <rect x="0" y="0" width="1400" height="860" fill="#0d1117"/>
 
   <!-- ============ main ============ -->
   <text x="78" y="32" font-size="20" fill="rgb(250,249,245)">main</text>
