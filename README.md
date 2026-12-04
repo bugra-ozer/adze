@@ -3,6 +3,7 @@
   <source media="(prefers-color-scheme: light)" srcset="asset/adze_logo_light.svg">
   <img alt="adze" src="asset/adze_logo_light.svg">
 </picture>
+
 > A production level, lightweight, and rapid webhook normalization tool.
 
 [![.github/workflows/Continuous%20Integration.yml](https://img.shields.io/github/actions/workflow/status/bugra-ozer/adze/Continuous%20Integration.yml?style=flat-square&logo=github&label=Continuous%20Integration)](https://github.com/bugra-ozer/adze/Continuous%20Integration.yml)
